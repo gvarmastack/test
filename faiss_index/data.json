@@ -1,0 +1,233 @@
+[
+  {
+    "text": "SECTION 3\nACTIVITY: Company Registration\nPENALTY: NOT_SPECIFIED\nDETAILS: ",
+    "meta": {
+      "section": "3",
+      "penalty": ""
+    }
+  },
+  {
+    "text": "SECTION 12\nACTIVITY: Registered Office Maintenance\nPENALTY: NOT_SPECIFIED\nDETAILS: ",
+    "meta": {
+      "section": "12",
+      "penalty": ""
+    }
+  },
+  {
+    "text": "SECTION 153\nACTIVITY: Director Identification Number (DIN) Compliance\nPENALTY: NOT_SPECIFIED\nDETAILS: ",
+    "meta": {
+      "section": "153",
+      "penalty": ""
+    }
+  },
+  {
+    "text": "SECTION 88\nACTIVITY: Register of Members Maintenance\nPENALTY: NOT_SPECIFIED\nDETAILS: ",
+    "meta": {
+      "section": "88",
+      "penalty": ""
+    }
+  },
+  {
+    "text": "SECTION 170\nACTIVITY: Register of Directors and Key Managerial Personnel\nPENALTY: NOT_SPECIFIED\nDETAILS: ",
+    "meta": {
+      "section": "170",
+      "penalty": ""
+    }
+  },
+  {
+    "text": "SECTION 85\nACTIVITY: Register of Charges\nPENALTY: NOT_SPECIFIED\nDETAILS: ",
+    "meta": {
+      "section": "85",
+      "penalty": ""
+    }
+  },
+  {
+    "text": "SECTION 189\nACTIVITY: Register of Contracts with Director Interest\nPENALTY: NOT_SPECIFIED\nDETAILS: ",
+    "meta": {
+      "section": "189",
+      "penalty": ""
+    }
+  },
+  {
+    "text": "SECTION 90\nACTIVITY: Register of Significant Beneficial Owners\nPENALTY: NOT_SPECIFIED\nDETAILS: ",
+    "meta": {
+      "section": "90",
+      "penalty": ""
+    }
+  },
+  {
+    "text": "SECTION 128\nACTIVITY: Preparation of Financial Statements\nPENALTY: NOT_SPECIFIED\nDETAILS: ",
+    "meta": {
+      "section": "128",
+      "penalty": ""
+    }
+  },
+  {
+    "text": "SECTION 134\nACTIVITY: Board's Report Preparation\nPENALTY: NOT_SPECIFIED\nDETAILS: ",
+    "meta": {
+      "section": "134",
+      "penalty": ""
+    }
+  },
+  {
+    "text": "SECTION 139\nACTIVITY: Auditor Appointment\nPENALTY: NOT_SPECIFIED\nDETAILS: ",
+    "meta": {
+      "section": "139",
+      "penalty": ""
+    }
+  },
+  {
+    "text": "SECTION 143\nACTIVITY: Audit of Financial Statements\nPENALTY: NOT_SPECIFIED\nDETAILS: ",
+    "meta": {
+      "section": "143",
+      "penalty": ""
+    }
+  },
+  {
+    "text": "SECTION 137\nACTIVITY: Filing of Financial Statements with Registrar\nPENALTY: NOT_SPECIFIED\nDETAILS: ",
+    "meta": {
+      "section": "137",
+      "penalty": ""
+    }
+  },
+  {
+    "text": "SECTION 96\nACTIVITY: Annual General Meeting\nPENALTY: NOT_SPECIFIED\nDETAILS: ",
+    "meta": {
+      "section": "96",
+      "penalty": ""
+    }
+  },
+  {
+    "text": "SECTION 101\nACTIVITY: AGM Notice Issuance\nPENALTY: NOT_SPECIFIED\nDETAILS: ",
+    "meta": {
+      "section": "101",
+      "penalty": ""
+    }
+  },
+  {
+    "text": "SECTION 102\nACTIVITY: Statement of Material Facts\nPENALTY: NOT_SPECIFIED\nDETAILS: ",
+    "meta": {
+      "section": "102",
+      "penalty": ""
+    }
+  },
+  {
+    "text": "SECTION 173\nACTIVITY: Board Meetings\nPENALTY: NOT_SPECIFIED\nDETAILS: ",
+    "meta": {
+      "section": "173",
+      "penalty": ""
+    }
+  },
+  {
+    "text": "SECTION 173\nACTIVITY: Board Meeting Notice\nPENALTY: NOT_SPECIFIED\nDETAILS: ",
+    "meta": {
+      "section": "173",
+      "penalty": ""
+    }
+  },
+  {
+    "text": "SECTION 118\nACTIVITY: Board Minutes\nPENALTY: NOT_SPECIFIED\nDETAILS: ",
+    "meta": {
+      "section": "118",
+      "penalty": ""
+    }
+  },
+  {
+    "text": "SECTION 92\nACTIVITY: Annual Return Preparation\nPENALTY: NOT_SPECIFIED\nDETAILS: ",
+    "meta": {
+      "section": "92",
+      "penalty": ""
+    }
+  },
+  {
+    "text": "SECTION 92\nACTIVITY: Annual Return Filing\nPENALTY: NOT_SPECIFIED\nDETAILS: ",
+    "meta": {
+      "section": "92",
+      "penalty": ""
+    }
+  },
+  {
+    "text": "SECTION 77\nACTIVITY: Charge Registration\nPENALTY: NOT_SPECIFIED\nDETAILS: ",
+    "meta": {
+      "section": "77",
+      "penalty": ""
+    }
+  },
+  {
+    "text": "SECTION 82\nACTIVITY: Charge Satisfaction\nPENALTY: NOT_SPECIFIED\nDETAILS: ",
+    "meta": {
+      "section": "82",
+      "penalty": ""
+    }
+  },
+  {
+    "text": "SECTION 123\nACTIVITY: Dividend Declaration\nPENALTY: NOT_SPECIFIED\nDETAILS: ",
+    "meta": {
+      "section": "123",
+      "penalty": ""
+    }
+  },
+  {
+    "text": "SECTION 123\nACTIVITY: Dividend Payment\nPENALTY: NOT_SPECIFIED\nDETAILS: ",
+    "meta": {
+      "section": "123",
+      "penalty": ""
+    }
+  },
+  {
+    "text": "SECTION 152\nACTIVITY: Director Appointment\nPENALTY: NOT_SPECIFIED\nDETAILS: ",
+    "meta": {
+      "section": "152",
+      "penalty": ""
+    }
+  },
+  {
+    "text": "SECTION 168\nACTIVITY: Director Resignation\nPENALTY: NOT_SPECIFIED\nDETAILS: ",
+    "meta": {
+      "section": "168",
+      "penalty": ""
+    }
+  },
+  {
+    "text": "SECTION 169\nACTIVITY: Director Removal\nPENALTY: NOT_SPECIFIED\nDETAILS: ",
+    "meta": {
+      "section": "169",
+      "penalty": ""
+    }
+  },
+  {
+    "text": "SECTION 188\nACTIVITY: Related Party Transaction Approval\nPENALTY: NOT_SPECIFIED\nDETAILS: ",
+    "meta": {
+      "section": "188",
+      "penalty": ""
+    }
+  },
+  {
+    "text": "SECTION 188\nACTIVITY: Related Party Transaction Disclosure\nPENALTY: NOT_SPECIFIED\nDETAILS: ",
+    "meta": {
+      "section": "188",
+      "penalty": ""
+    }
+  },
+  {
+    "text": "SECTION 138\nACTIVITY: Internal Audit\nPENALTY: NOT_SPECIFIED\nDETAILS: ",
+    "meta": {
+      "section": "138",
+      "penalty": ""
+    }
+  },
+  {
+    "text": "SECTION 73\nACTIVITY: Deposit Acceptance Compliance\nPENALTY: NOT_SPECIFIED\nDETAILS: ",
+    "meta": {
+      "section": "73",
+      "penalty": ""
+    }
+  },
+  {
+    "text": "SECTION 76\nACTIVITY: Deposit Repayment\nPENALTY: NOT_SPECIFIED\nDETAILS: ",
+    "meta": {
+      "section": "76",
+      "penalty": ""
+    }
+  }
+]
